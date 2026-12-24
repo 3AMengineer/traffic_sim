@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+# regenerable / large
+benchmark/osm_cache/
+benchmark/speed/
+benchmark/osm/barcelona.graphml
+benchmark/osm/rome.graphml
+# scenario simulation outputs (re-run scenario_gen.py --run to recreate)
+scenarios/*/calib/
+scenarios/*/tripinfo*.xml
+scenarios/*/*_disturbed.xml
+scenarios/*/summary.xml
+scenarios/*/stats.xml
+scenarios/*/collisions.xml
+scenarios/*/routes.rou.alt.xml
+scenarios/*/trips.xml

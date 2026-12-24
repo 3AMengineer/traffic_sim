@@ -1,0 +1,360 @@
+{
+  "seed": 24,
+  "duration_s": 3600,
+  "params": {
+    "area_m": 1031.1881856685209,
+    "min_spacing_m": 152.4141852511315,
+    "p_remove_edge": 0.243684454831798,
+    "p_signal": 0.3519199301810444,
+    "p_roundabout": 0.13463187611453764,
+    "roundabout_radius_m": 28.545309657626028,
+    "roundabout_min_arm_gap_deg": 60,
+    "stub_length_m": 120.0,
+    "speed_limits_kmh": [
+      40,
+      50,
+      60
+    ],
+    "weight_sigma": 1.1118815718685187,
+    "boundary_weight_factor": 1.1728609219819461,
+    "gravity_beta_per_km": 1.6137129060298439,
+    "mix_concentration": 34.61101793304246,
+    "route_random_factor": 1.7697280560217323,
+    "cycle_s_range": [
+      60,
+      180
+    ],
+    "min_green_s": 6,
+    "min_gap_lat_m": 0.3639702428745991,
+    "driver_sigma": 0.677181509862113,
+    "vehicle_mix": {
+      "car": 0.31385305767253313,
+      "twowheeler": 0.592874728464696,
+      "auto": 0.04400703090172058,
+      "bus": 0.01599629224869546,
+      "truck": 0.033268890712354955
+    },
+    "tau_s": {
+      "car": 0.8421610342177935,
+      "twowheeler": 1.245241961032144,
+      "auto": 1.1615411839436354,
+      "bus": 1.8363439352988848,
+      "truck": 1.2145571799060462
+    }
+  },
+  "network": {
+    "junctions": {
+      "signal": 19,
+      "roundabout": 2,
+      "unsignalised": 11
+    },
+    "entries": 10,
+    "road_km": 11.78
+  },
+  "signals": {
+    "n13": {
+      "cycle_s": 173.0,
+      "greens_s": [
+        78,
+        22,
+        35,
+        22
+      ]
+    },
+    "n14": {
+      "cycle_s": 159.0,
+      "greens_s": [
+        39,
+        112
+      ]
+    },
+    "n15": {
+      "cycle_s": 133.0,
+      "greens_s": [
+        71,
+        54
+      ]
+    },
+    "n16": {
+      "cycle_s": 62.0,
+      "greens_s": [
+        20,
+        34
+      ]
+    },
+    "n18": {
+      "cycle_s": 83.0,
+      "greens_s": [
+        30,
+        15,
+        26
+      ]
+    },
+    "n21": {
+      "cycle_s": 113.0,
+      "greens_s": [
+        33,
+        72
+      ]
+    },
+    "n22": {
+      "cycle_s": 126.0,
+      "greens_s": [
+        41,
+        27,
+        17,
+        25
+      ]
+    },
+    "n25": {
+      "cycle_s": 161.0,
+      "greens_s": [
+        46,
+        107
+      ]
+    },
+    "n27": {
+      "cycle_s": 80.0,
+      "greens_s": [
+        20,
+        52
+      ]
+    },
+    "n31": {
+      "cycle_s": 71.0,
+      "greens_s": [
+        23,
+        10,
+        26
+      ]
+    },
+    "n32": {
+      "cycle_s": 163.0,
+      "greens_s": [
+        25,
+        21,
+        54,
+        47
+      ]
+    },
+    "n33": {
+      "cycle_s": 157.0,
+      "greens_s": [
+        54,
+        19,
+        35,
+        32
+      ]
+    },
+    "n34": {
+      "cycle_s": 123.0,
+      "greens_s": [
+        37,
+        33,
+        15,
+        24
+      ]
+    },
+    "n35": {
+      "cycle_s": 162.0,
+      "greens_s": [
+        66,
+        90
+      ]
+    },
+    "n36": {
+      "cycle_s": 140.0,
+      "greens_s": [
+        22,
+        35,
+        47,
+        20
+      ]
+    },
+    "n37": {
+      "cycle_s": 172.0,
+      "greens_s": [
+        61,
+        54,
+        44
+      ]
+    },
+    "n4": {
+      "cycle_s": 107.0,
+      "greens_s": [
+        30,
+        28,
+        17,
+        16
+      ]
+    },
+    "n5": {
+      "cycle_s": 107.0,
+      "greens_s": [
+        17,
+        20,
+        18,
+        35
+      ]
+    },
+    "n9": {
+      "cycle_s": 88.0,
+      "greens_s": [
+        39,
+        41
+      ]
+    }
+  },
+  "demand": {
+    "capacity_veh_h": 12337.7,
+    "demand_ratio": 0.836,
+    "regime": "near_capacity",
+    "rate_veh_h": 10318.1,
+    "vehicles": 10250,
+    "od_weights": {
+      "n0": 0.745,
+      "n1": 4.96,
+      "n3": 0.376,
+      "n4": 0.466,
+      "n5": 0.6,
+      "n6": 6.475,
+      "n7": 8.07,
+      "n8": 4.1,
+      "n9": 0.782,
+      "n10": 1.761,
+      "n11": 1.356,
+      "n13": 1.158,
+      "n14": 0.393,
+      "n15": 2.167,
+      "n16": 0.221,
+      "n17": 3.876,
+      "n18": 3.538,
+      "n19": 0.928,
+      "n20": 0.825,
+      "n21": 4.682,
+      "n22": 1.33,
+      "n23": 5.468,
+      "n24": 5.481,
+      "n25": 0.833,
+      "n26": 0.362,
+      "n27": 0.519,
+      "n28": 0.264,
+      "n29": 0.383,
+      "n30": 2.055,
+      "n31": 1.272,
+      "n32": 3.387,
+      "n33": 0.715,
+      "n34": 1.445,
+      "n35": 0.455,
+      "n36": 3.26,
+      "n37": 0.731,
+      "s0": 0.423,
+      "s1": 0.39,
+      "s2": 3.828,
+      "s3": 0.906,
+      "s4": 3.266,
+      "s5": 2.375,
+      "s6": 0.835,
+      "s7": 1.158,
+      "s8": 0.358,
+      "s9": 6.824
+    }
+  },
+  "capacity_runs": [
+    {
+      "rate_veh_h": 1000.0,
+      "stable": true,
+      "n_mid": 21.0,
+      "n_end": 24.4,
+      "waiting_end": 0.0,
+      "teleports": 0
+    },
+    {
+      "rate_veh_h": 2000.0,
+      "stable": true,
+      "n_mid": 51.9,
+      "n_end": 52.1,
+      "waiting_end": 0.0,
+      "teleports": 0
+    },
+    {
+      "rate_veh_h": 4000.0,
+      "stable": true,
+      "n_mid": 98.4,
+      "n_end": 118.6,
+      "waiting_end": 0.0,
+      "teleports": 0
+    },
+    {
+      "rate_veh_h": 8000.0,
+      "stable": true,
+      "n_mid": 224.2,
+      "n_end": 211.8,
+      "waiting_end": 1.0,
+      "teleports": 0
+    },
+    {
+      "rate_veh_h": 16000.0,
+      "stable": false,
+      "n_mid": 759.9,
+      "n_end": 1106.3,
+      "waiting_end": 0.0,
+      "teleports": 11
+    },
+    {
+      "rate_veh_h": 11313.7,
+      "stable": true,
+      "n_mid": 393.8,
+      "n_end": 428.3,
+      "waiting_end": 0.0,
+      "teleports": 0
+    },
+    {
+      "rate_veh_h": 13454.3,
+      "stable": false,
+      "n_mid": 591.7,
+      "n_end": 758.5,
+      "waiting_end": 2.0,
+      "teleports": 2
+    },
+    {
+      "rate_veh_h": 12337.7,
+      "stable": true,
+      "n_mid": 481.9,
+      "n_end": 564.2,
+      "waiting_end": 2.0,
+      "teleports": 0
+    },
+    {
+      "rate_veh_h": 12883.9,
+      "stable": false,
+      "n_mid": 437.0,
+      "n_end": 561.2,
+      "waiting_end": 0.0,
+      "teleports": 0
+    },
+    {
+      "rate_veh_h": 12607.8,
+      "stable": false,
+      "n_mid": 543.5,
+      "n_end": 677.9,
+      "waiting_end": 4.0,
+      "teleports": 1
+    }
+  ],
+  "unroutable_trips": 0,
+  "sim": {
+    "loaded": 10250,
+    "inserted": 10250,
+    "still_waiting_to_enter": 0,
+    "still_running": 0,
+    "teleports": 0,
+    "collisions": 0,
+    "mean_trip_s": 132.08,
+    "mean_waiting_s": 61.32,
+    "mean_speed_kmh": 30.0,
+    "n_mid": 424.0,
+    "n_end": 382.5,
+    "growth_ratio": 0.9
+  }
+}

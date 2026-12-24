@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configuration>
+  <input>
+    <net-file value="net.net.xml" />
+    <route-files value="routes.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="5400" />
+    <step-length value="0.5" />
+  </time>
+  <processing>
+    <lateral-resolution value="0.8" />
+    <time-to-teleport value="300" />
+  </processing>
+  <random_number>
+    <seed value="18" />
+  </random_number>
+  <output>
+    <statistic-output value="stats.xml" />
+    <tripinfo-output value="tripinfo.xml" />
+    <collision-output value="collisions.xml" />
+    <summary-output value="summary.xml" />
+    <summary-output.period value="10" />
+  </output>
+  <report>
+    <no-step-log value="true" />
+    <no-warnings value="true" />
+  </report>
+</configuration>

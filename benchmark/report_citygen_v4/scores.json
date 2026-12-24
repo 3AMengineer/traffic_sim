@@ -1,0 +1,42 @@
+{
+ "scores": [
+  {
+   "comparison": "citygen v4 vs all real cities",
+   "recall": 0.04484375,
+   "precision": 0.31468749999999995,
+   "mahalanobis_outlier_rate": 0.045,
+   "n": 320
+  },
+  {
+   "comparison": "citygen v4 vs held-out test cities",
+   "recall": 0.07135416666666668,
+   "precision": 0.3744791666666667,
+   "mahalanobis_outlier_rate": 0.0975,
+   "n": 192
+  },
+  {
+   "comparison": "Training-city patches vs held-out test cities (approach A preview)",
+   "recall": 0.7614583333333333,
+   "precision": 0.7992187499999999,
+   "mahalanobis_outlier_rate": 0.015,
+   "n": 192
+  }
+ ],
+ "gaps": {
+  "detour_median": 0.661875,
+  "share_5plus": 0.5940625,
+  "junction_density_km2": 0.418125,
+  "seg_straightness": 0.41125,
+  "angle_sharp": 0.41,
+  "block_triangle_share": 0.379375,
+  "block_quad_share": 0.3746875,
+  "share_3way": 0.371875,
+  "seg_len_median_m": 0.31875,
+  "share_4way": 0.2690625,
+  "deadend_share": 0.18875,
+  "angle_near90": 0.1846875,
+  "seg_len_spread": 0.1765625,
+  "meshedness": 0.1203125,
+  "block_area_median_m2": 0.100625
+ }
+}

@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge from="n3_r0" to="n3_r2" id="n3_ring0" numLanes="1" width="8.0" speed="6.94" shape="513.74,904.26 508.77,901.58 503.39,899.86 497.78,899.15 492.14,899.47 486.65,900.83 481.50,903.16 476.87,906.40 472.90,910.42 469.74,915.11 467.49,920.29 466.23,925.80 465.99,931.45 466.79,937.04 468.60,942.40 471.36,947.33 474.98,951.67" />
+  <edge from="n3_r1" to="n3_r0" id="n3_ring1" numLanes="1" width="8.0" speed="6.94" shape="522.60,946.57 525.33,941.25 526.99,935.50 527.50,929.54 526.85,923.60 525.06,917.89 522.20,912.64 518.38,908.04 513.74,904.26" />
+  <edge from="n3_r2" to="n3_r1" id="n3_ring2" numLanes="1" width="8.0" speed="6.94" shape="474.98,951.67 479.18,955.19 483.95,957.90 489.12,959.72 494.53,960.60 500.01,960.50 505.38,959.43 510.48,957.43 515.15,954.55 519.23,950.89 522.60,946.57" />
+  <edge from="n6_r0" to="n6_r2" id="n6_ring0" numLanes="1" width="8.0" speed="6.94" shape="91.37,48.75 87.60,53.02 84.68,57.91 82.71,63.26 81.77,68.88 81.87,74.57 83.02,80.15 85.18,85.43 88.28,90.21 92.21,94.34 96.83,97.68" />
+  <edge from="n6_r1" to="n6_r0" id="n6_ring1" numLanes="1" width="8.0" speed="6.94" shape="143.02,74.70 143.15,68.94 142.19,63.25 140.19,57.84 137.21,52.89 133.37,48.59 128.79,45.09 123.63,42.50 118.09,40.91 112.34,40.39 106.60,40.96 101.06,42.58 95.93,45.21 91.37,48.75" />
+  <edge from="n6_r2" to="n6_r1" id="n6_ring2" numLanes="1" width="8.0" speed="6.94" shape="96.83,97.68 101.85,100.05 107.21,101.49 112.75,101.94 118.27,101.38 123.61,99.84 128.59,97.37 133.03,94.04 136.81,89.97 139.80,85.29 141.89,80.14 143.02,74.70" />
+  <edge from="n18_r0" to="n18_r3" id="n18_ring0" numLanes="1" width="8.0" speed="6.94" shape="117.03,409.49 112.73,412.90 109.11,417.02 106.28,421.72 104.32,426.84 103.31,432.24 103.27,437.72 104.20,443.13 106.08,448.28 108.84,453.02 112.41,457.19 116.65,460.67 121.45,463.33 126.64,465.10" />
+  <edge from="n18_r1" to="n18_r0" id="n18_ring1" numLanes="1" width="8.0" speed="6.94" shape="154.73,412.52 150.09,409.02 144.88,406.45 139.28,404.90 133.49,404.44 127.72,405.07 122.17,406.77 117.03,409.49" />
+  <edge from="n18_r2" to="n18_r1" id="n18_ring2" numLanes="1" width="8.0" speed="6.94" shape="162.35,447.02 163.97,441.90 164.68,436.58 164.45,431.21 163.29,425.97 161.24,421.01 158.35,416.48 154.73,412.52" />
+  <edge from="n18_r3" to="n18_r2" id="n18_ring3" numLanes="1" width="8.0" speed="6.94" shape="126.64,465.10 132.02,465.92 137.46,465.78 142.79,464.68 147.84,462.66 152.45,459.78 156.49,456.14 159.83,451.84 162.35,447.02" />
+  <edge from="n0" to="n25" id="n0_to_n25" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n25" to="n0" id="n25_to_n0" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n0" to="n17" id="n0_to_n17" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n17" to="n0" id="n17_to_n0" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n0" to="n11" id="n0_to_n11" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n11" to="n0" id="n11_to_n0" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n1" to="n16" id="n1_to_n16" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n16" to="n1" id="n16_to_n1" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n1" to="n27" id="n1_to_n27" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n27" to="n1" id="n27_to_n1" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n1" to="n10" id="n1_to_n10" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n10" to="n1" id="n10_to_n1" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n1" to="n13" id="n1_to_n13" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n13" to="n1" id="n13_to_n1" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n2" to="n5" id="n2_to_n5" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n5" to="n2" id="n5_to_n2" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n2" to="n21" id="n2_to_n21" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n21" to="n2" id="n21_to_n2" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n2" to="n22" id="n2_to_n22" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n22" to="n2" id="n22_to_n2" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n3_r0" to="n25" id="n3_to_n25" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n25" to="n3_r0" id="n25_to_n3" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n3_r1" to="n19" id="n3_to_n19" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n19" to="n3_r1" id="n19_to_n3" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n3_r2" to="n22" id="n3_to_n22" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n22" to="n3_r2" id="n22_to_n3" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n4" to="n8" id="n4_to_n8" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n8" to="n4" id="n8_to_n4" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n4" to="n7" id="n4_to_n7" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n7" to="n4" id="n7_to_n4" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n4" to="n9" id="n4_to_n9" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n9" to="n4" id="n9_to_n4" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n4" to="n24" id="n4_to_n24" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n24" to="n4" id="n24_to_n4" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n5" to="n18_r3" id="n5_to_n18" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n18_r3" to="n5" id="n18_to_n5" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n6_r1" to="n16" id="n6_to_n16" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n16" to="n6_r1" id="n16_to_n6" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n6_r2" to="n26" id="n6_to_n26" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n26" to="n6_r2" id="n26_to_n6" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n6_r0" to="s2" id="n6_to_s2" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="s2" to="n6_r0" id="s2_to_n6" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n7" to="n13" id="n7_to_n13" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n13" to="n7" id="n13_to_n7" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n7" to="n20" id="n7_to_n20" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n20" to="n7" id="n20_to_n7" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n7" to="s5" id="n7_to_s5" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="s5" to="n7" id="s5_to_n7" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n8" to="n9" id="n8_to_n9" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n9" to="n8" id="n9_to_n8" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n8" to="n15" id="n8_to_n15" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n15" to="n8" id="n15_to_n8" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n10" to="n23" id="n10_to_n23" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n23" to="n10" id="n23_to_n10" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n10" to="n17" id="n10_to_n17" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n17" to="n10" id="n17_to_n10" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n11" to="n24" id="n11_to_n24" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n24" to="n11" id="n24_to_n11" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n11" to="n17" id="n11_to_n17" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n17" to="n11" id="n17_to_n11" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n11" to="n25" id="n11_to_n25" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n25" to="n11" id="n25_to_n11" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n12" to="n15" id="n12_to_n15" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n15" to="n12" id="n15_to_n12" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n12" to="n14" id="n12_to_n14" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n14" to="n12" id="n14_to_n12" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n12" to="s6" id="n12_to_s6" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="s6" to="n12" id="s6_to_n12" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n13" to="n27" id="n13_to_n27" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n27" to="n13" id="n27_to_n13" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n13" to="n24" id="n13_to_n24" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n24" to="n13" id="n24_to_n13" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n14" to="n15" id="n14_to_n15" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n15" to="n14" id="n15_to_n14" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n14" to="n19" id="n14_to_n19" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n19" to="n14" id="n19_to_n14" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n16" to="n23" id="n16_to_n23" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n23" to="n16" id="n23_to_n16" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n17" to="n18_r2" id="n17_to_n18" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n18_r2" to="n17" id="n18_to_n17" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n18_r0" to="n26" id="n18_to_n26" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n26" to="n18_r0" id="n26_to_n18" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n18_r1" to="n23" id="n18_to_n23" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n23" to="n18_r1" id="n23_to_n18" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n19" to="n22" id="n19_to_n22" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n22" to="n19" id="n22_to_n19" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n20" to="n27" id="n20_to_n27" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n27" to="n20" id="n27_to_n20" numLanes="1" width="10.0" speed="13.89" />
+  <edge from="n20" to="s4" id="n20_to_s4" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="s4" to="n20" id="s4_to_n20" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n21" to="n22" id="n21_to_n22" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n22" to="n21" id="n22_to_n21" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n21" to="s0" id="n21_to_s0" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="s0" to="n21" id="s0_to_n21" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n22" to="s7" id="n22_to_s7" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="s7" to="n22" id="s7_to_n22" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n23" to="n26" id="n23_to_n26" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n26" to="n23" id="n26_to_n23" numLanes="1" width="10.0" speed="11.11" />
+  <edge from="n26" to="s1" id="n26_to_s1" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="s1" to="n26" id="s1_to_n26" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="n27" to="s3" id="n27_to_s3" numLanes="1" width="10.0" speed="16.67" />
+  <edge from="s3" to="n27" id="s3_to_n27" numLanes="1" width="10.0" speed="16.67" />
+</edges>

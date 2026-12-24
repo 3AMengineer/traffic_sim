@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="n0" x="186.08" y="1123.44" type="traffic_light" />
+  <node id="n1" x="597.75" y="134.20" type="priority" />
+  <node id="n2" x="722.17" y="899.61" type="priority" />
+  <node id="n3" x="45.86" y="612.25" type="traffic_light" />
+  <node id="n4" x="972.81" y="590.14" type="priority" />
+  <node id="n5_r0" x="219.88" y="903.09" type="priority" />
+  <node id="n5_r1" x="246.34" y="919.40" type="priority" />
+  <node id="n5_r2" x="217.16" y="955.27" type="priority" />
+  <node id="n5_r3" x="196.25" y="935.22" type="priority" />
+  <node id="n6" x="221.61" y="94.46" type="traffic_light" />
+  <node id="n7" x="990.59" y="997.60" type="priority" />
+  <node id="n8" x="967.82" y="326.49" type="traffic_light" />
+  <node id="n9" x="764.87" y="284.42" type="traffic_light" />
+  <node id="n10" x="962.84" y="72.64" type="traffic_light" />
+  <node id="n11" x="434.52" y="366.87" type="traffic_light" />
+  <node id="n12" x="440.64" y="840.09" type="priority" />
+  <node id="n13" x="757.36" y="499.48" type="priority" />
+  <node id="n14" x="217.55" y="454.61" type="traffic_light" />
+  <node id="n15" x="451.81" y="1128.96" type="priority" />
+  <node id="n16" x="441.87" y="583.54" type="priority" />
+  <node id="n17" x="19.49" y="351.55" type="traffic_light" />
+  <node id="n18" x="612.99" y="708.38" type="priority" />
+  <node id="n19" x="858.22" y="753.66" type="priority" />
+  <node id="n20" x="22.97" y="94.81" type="priority" />
+  <node id="n21" x="747.92" y="1096.78" type="traffic_light" />
+  <node id="n22" x="205.97" y="726.18" type="priority" />
+  <node id="n23" x="1070.23" y="769.56" type="priority" />
+  <node id="n24" x="1128.32" y="197.15" type="traffic_light" />
+  <node id="n25" x="1118.92" y="1149.46" type="priority" />
+  <node id="n26" x="1142.84" y="452.21" type="traffic_light" />
+  <node id="n27" x="425.69" y="18.51" type="traffic_light" />
+  <node id="n28" x="5.41" y="978.73" type="priority" />
+  <node id="n29" x="761.92" y="18.09" type="traffic_light" />
+  <node id="n30" x="1157.96" y="0.34" type="priority" />
+  <node id="s0" x="-92.57" y="1048.01" type="priority" />
+  <node id="s1" x="-70.88" y="20.03" type="priority" />
+  <node id="s2" x="388.23" y="-95.49" type="priority" />
+  <node id="s3" x="1242.75" y="-84.57" type="priority" />
+  <node id="s4" x="1260.67" y="429.45" type="priority" />
+  <node id="s5" x="1197.74" y="1239.95" type="priority" />
+  <node id="s6" x="115.04" y="1220.15" type="priority" />
+</nodes>

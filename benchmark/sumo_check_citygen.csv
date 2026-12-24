@@ -1,0 +1,401 @@
+map,realism_pass,validity_fails,build_ok,junctions,signals,sim_ok,trips,unroutable_share,teleports,collisions,inserted,seconds
+citygen seed 1,True,,True,105,27,True,53,0.0,0,0,53,1.3
+citygen seed 2,False,B4 1 junctions with > 6 arms,True,397,60,True,188,0.0,0,0,188,3.3
+citygen seed 3,False,,True,287,52,True,124,0.0,0,0,124,1.9
+citygen seed 4,True,,True,233,57,True,139,0.0,0,0,139,2.7
+citygen seed 5,True,,True,118,16,True,59,0.0,0,0,59,1.1
+citygen seed 6,True,,True,171,52,True,86,0.0,0,0,86,1.3
+citygen seed 7,True,,True,378,61,True,194,0.0,0,0,194,3.3
+citygen seed 8,False,B1 not connected,True,567,124,True,274,0.0,0,0,274,5.4
+citygen seed 9,True,,True,132,43,True,77,0.0,0,0,77,1.5
+citygen seed 10,False,,True,537,118,True,308,0.0,0,0,308,5.5
+citygen seed 11,True,,True,259,47,True,114,0.0,0,0,114,1.9
+citygen seed 12,True,,True,191,45,True,86,0.0,0,0,86,1.5
+citygen seed 13,True,,True,184,31,True,104,0.0,0,0,104,2.3
+citygen seed 14,True,,True,182,44,True,101,0.0,0,0,101,2.0
+citygen seed 15,True,,True,400,95,True,208,0.0,0,0,208,3.6
+citygen seed 16,True,,True,151,49,True,77,0.0,0,0,77,1.7
+citygen seed 17,False,,True,206,44,True,115,0.0,0,0,115,2.4
+citygen seed 18,False,,True,330,105,True,161,0.0,0,0,161,3.5
+citygen seed 19,True,,True,417,123,True,205,0.0,0,0,205,4.7
+citygen seed 20,True,,True,92,14,True,41,0.0,0,0,41,1.4
+citygen seed 21,True,,True,111,45,True,62,0.0,0,0,62,1.5
+citygen seed 22,True,,True,555,138,True,271,0.0,0,0,271,4.7
+citygen seed 23,True,,True,332,59,True,173,0.0,0,0,173,2.5
+citygen seed 24,True,,True,199,66,True,94,0.0,0,0,94,2.1
+citygen seed 25,True,B2 1 segments < 10 m,True,78,24,True,32,0.0,0,0,32,1.4
+citygen seed 26,True,B1 not connected,True,201,66,True,100,0.0,0,0,100,1.6
+citygen seed 27,True,B2 14 segments < 10 m,True,406,94,True,211,0.0,0,0,211,3.7
+citygen seed 28,False,,True,171,26,True,93,0.0,0,0,93,1.1
+citygen seed 29,False,,True,205,53,True,80,0.0,0,0,80,1.7
+citygen seed 30,True,,True,459,115,True,217,0.0,0,0,217,3.6
+citygen seed 31,True,B1 not connected,True,212,57,True,122,0.0,0,0,122,2.3
+citygen seed 32,True,,True,44,18,True,16,0.0,0,0,16,1.2
+citygen seed 33,True,,True,100,47,True,49,0.0,0,0,49,1.7
+citygen seed 34,True,,True,236,64,True,109,0.0,0,0,109,2.2
+citygen seed 35,False,B1 not connected,True,36,12,True,16,0.0,0,0,16,0.9
+citygen seed 36,True,,True,318,83,True,146,0.0,0,0,146,2.5
+citygen seed 37,True,,True,170,51,True,91,0.0,0,0,91,1.8
+citygen seed 38,False,,True,493,113,True,246,0.0,0,0,246,4.2
+citygen seed 39,True,B1 not connected,True,168,31,True,84,0.0,0,0,84,1.8
+citygen seed 40,True,B1 not connected,True,50,20,True,29,0.0,0,0,29,1.2
+citygen seed 41,False,,True,58,14,True,22,0.0,0,0,22,0.8
+citygen seed 42,True,,True,304,83,True,163,0.0,0,0,163,2.2
+citygen seed 43,False,,True,559,136,True,287,0.0,0,0,287,5.0
+citygen seed 44,True,,True,104,17,True,42,0.0,0,0,42,1.2
+citygen seed 45,True,,True,114,39,True,59,0.0,0,0,59,1.9
+citygen seed 46,True,,True,95,31,True,58,0.0,0,0,58,1.0
+citygen seed 47,True,,True,125,35,True,68,0.0,0,0,68,1.6
+citygen seed 48,True,B1 not connected,True,137,34,True,66,0.0,0,0,66,1.5
+citygen seed 49,True,B2 1 segments < 10 m,True,57,16,True,26,0.0,0,0,26,1.3
+citygen seed 50,False,,True,539,77,True,284,0.0,0,0,284,5.6
+citygen seed 51,True,,True,149,49,True,92,0.0,0,0,92,2.1
+citygen seed 52,False,,True,184,35,True,95,0.0,0,0,95,1.7
+citygen seed 53,True,,True,424,98,True,205,0.0,0,0,205,4.1
+citygen seed 54,True,,True,249,74,True,115,0.0,0,0,115,2.1
+citygen seed 55,True,,True,120,41,True,53,0.0,0,0,53,1.4
+citygen seed 56,True,,True,489,108,True,255,0.0,0,0,255,5.0
+citygen seed 57,True,,True,268,60,True,140,0.0,0,0,140,2.6
+citygen seed 58,True,,True,37,13,True,16,0.0,0,0,16,1.1
+citygen seed 59,True,B1 not connected,True,130,19,True,67,0.0,0,0,67,1.4
+citygen seed 60,True,,True,170,47,True,80,0.0,0,0,80,1.6
+citygen seed 61,True,,True,75,24,True,35,0.0,0,0,35,1.0
+citygen seed 62,False,,True,124,38,True,64,0.0,0,0,64,1.5
+citygen seed 63,False,,True,313,68,True,144,0.0,0,0,144,3.6
+citygen seed 64,True,,True,87,44,True,57,0.0,0,0,57,1.2
+citygen seed 65,True,,True,258,59,True,103,0.0,0,0,103,1.8
+citygen seed 66,True,,True,196,41,True,115,0.0,0,0,115,2.4
+citygen seed 67,True,,True,117,30,True,57,0.0,0,0,57,1.3
+citygen seed 68,False,,True,899,188,True,448,0.0,4,0,448,10.5
+citygen seed 69,True,,True,118,26,True,61,0.0,0,0,61,1.1
+citygen seed 70,True,,True,211,41,True,102,0.0,0,0,102,1.3
+citygen seed 71,True,,True,113,27,True,51,0.0,0,0,51,1.5
+citygen seed 72,True,B1 not connected,True,143,31,True,81,0.0,0,0,81,1.4
+citygen seed 73,True,,True,252,89,True,126,0.0,0,0,126,2.9
+citygen seed 74,True,,True,195,39,True,112,0.0,0,0,112,1.9
+citygen seed 75,True,,True,149,65,True,67,0.0,0,0,67,1.4
+citygen seed 76,True,,True,375,87,True,195,0.0,0,0,195,3.5
+citygen seed 77,True,,True,180,41,True,99,0.0,0,0,99,1.7
+citygen seed 78,True,,True,417,70,True,205,0.0,0,0,205,3.7
+citygen seed 79,True,,True,210,62,True,123,0.0,0,0,123,2.2
+citygen seed 80,True,,True,84,27,True,47,0.0,0,0,47,1.3
+citygen seed 81,True,,True,202,48,True,99,0.0,0,0,99,1.7
+citygen seed 82,False,,True,247,46,True,120,0.0,1,0,120,2.4
+citygen seed 83,True,,True,277,95,True,132,0.0,0,0,132,2.5
+citygen seed 84,True,,True,490,96,True,256,0.0,0,0,256,4.7
+citygen seed 85,False,,True,264,57,True,104,0.0,0,0,104,2.2
+citygen seed 86,True,,True,150,41,True,78,0.0,0,0,78,1.7
+citygen seed 87,True,,True,160,48,True,82,0.0,0,0,82,1.3
+citygen seed 88,True,,True,148,39,True,66,0.0,0,0,66,1.8
+citygen seed 89,True,B1 not connected,True,132,34,True,68,0.0,0,0,68,1.8
+citygen seed 90,True,,True,87,25,True,41,0.0,0,0,41,0.9
+citygen seed 91,True,,True,253,54,True,119,0.0,0,0,119,2.2
+citygen seed 92,True,B1 not connected,True,141,20,True,73,0.0,0,0,73,1.5
+citygen seed 93,True,,True,403,115,True,200,0.0,0,0,200,3.9
+citygen seed 94,True,,True,160,51,True,73,0.0,0,0,73,1.5
+citygen seed 95,True,,True,105,24,True,53,0.0,0,0,53,1.0
+citygen seed 96,False,,True,557,95,True,290,0.0,0,0,290,6.3
+citygen seed 97,True,B1 not connected,True,211,33,True,111,0.0,0,0,111,1.9
+citygen seed 98,True,B1 not connected,True,127,29,True,80,0.0,0,0,80,1.6
+citygen seed 99,True,,True,83,27,True,42,0.0,0,0,42,1.1
+citygen seed 100,True,,True,148,51,True,84,0.0,0,0,84,1.9
+citygen seed 101,True,,True,227,68,True,136,0.0,0,0,136,1.6
+citygen seed 102,True,,True,474,140,True,219,0.0,0,0,219,4.2
+citygen seed 103,True,,True,290,78,True,138,0.0,0,0,138,2.7
+citygen seed 104,True,B1 not connected,True,90,21,True,53,0.0,0,0,53,1.2
+citygen seed 105,True,,True,255,71,True,110,0.0,0,0,110,2.7
+citygen seed 106,True,B1 not connected,True,65,22,True,25,0.0,0,0,25,1.0
+citygen seed 107,True,,True,388,99,True,200,0.0,0,1,200,2.7
+citygen seed 108,True,B1 not connected,True,49,20,True,31,0.0,0,0,31,1.2
+citygen seed 109,True,B1 not connected,True,171,30,True,87,0.0,0,0,87,1.9
+citygen seed 110,True,,True,207,36,True,122,0.0,0,0,122,2.1
+citygen seed 111,True,,True,149,40,True,64,0.0,0,0,64,1.4
+citygen seed 112,True,,True,267,61,True,117,0.0,0,0,117,2.1
+citygen seed 113,False,,True,383,92,True,166,0.0,0,0,166,2.9
+citygen seed 114,True,,True,205,47,True,109,0.0,0,0,109,2.2
+citygen seed 115,True,,True,298,76,True,156,0.0,0,0,156,2.9
+citygen seed 116,True,,True,82,20,True,34,0.0,0,0,34,1.4
+citygen seed 117,True,B2 1 segments < 10 m,True,104,42,True,62,0.0,0,0,62,1.1
+citygen seed 118,True,,True,545,128,True,303,0.0,0,0,303,4.6
+citygen seed 119,True,,True,228,55,True,125,0.0,0,0,125,1.5
+citygen seed 120,True,,True,659,180,True,351,0.0,0,0,351,6.7
+citygen seed 121,True,,True,131,24,True,69,0.0,0,0,69,1.6
+citygen seed 122,True,,True,206,59,True,114,0.0,0,0,114,2.1
+citygen seed 123,True,,True,257,65,True,135,0.0,0,0,135,3.0
+citygen seed 124,True,,True,63,14,True,25,0.0,0,0,25,1.4
+citygen seed 125,True,,True,422,90,True,228,0.0,0,0,228,4.4
+citygen seed 126,True,B2 3 segments < 10 m,True,124,30,True,51,0.0,0,0,51,1.3
+citygen seed 127,True,,True,691,162,True,309,0.0,0,0,309,6.1
+citygen seed 128,True,,True,164,35,True,86,0.0,0,0,86,2.3
+citygen seed 129,True,,True,251,78,True,122,0.0,0,0,122,2.3
+citygen seed 130,True,B1 not connected,True,199,45,True,98,0.0,0,0,98,1.6
+citygen seed 131,True,B4 1 junctions with > 6 arms,True,271,56,True,140,0.0,0,0,140,2.5
+citygen seed 132,True,,True,54,11,True,33,0.0,0,0,33,1.5
+citygen seed 133,True,B2 3 segments < 10 m,True,189,61,True,90,0.0,0,0,90,1.8
+citygen seed 134,True,,True,210,48,True,106,0.0,0,0,106,2.3
+citygen seed 135,False,B4 2 junctions with > 6 arms,True,742,160,True,374,0.0,0,0,374,9.1
+citygen seed 136,True,,True,98,27,True,40,0.0,0,0,40,1.5
+citygen seed 137,True,,True,213,56,True,119,0.0,0,0,119,2.4
+citygen seed 138,True,,True,382,100,True,194,0.0,0,0,194,2.4
+citygen seed 139,False,,True,225,66,True,110,0.0,0,0,110,1.9
+citygen seed 140,False,,True,67,21,True,36,0.0,0,0,36,1.5
+citygen seed 141,False,,True,216,45,True,109,0.0,0,0,109,1.5
+citygen seed 142,True,,True,248,64,True,114,0.0,0,0,114,2.4
+citygen seed 143,True,,True,136,46,True,66,0.0,0,0,66,1.8
+citygen seed 144,True,,True,371,107,True,198,0.0,0,0,198,3.5
+citygen seed 145,False,B2 6 segments < 10 m,True,357,79,True,182,0.0,0,0,182,3.9
+citygen seed 146,True,,True,269,75,True,146,0.0,0,0,146,2.9
+citygen seed 147,True,,True,316,83,True,163,0.0,0,0,163,3.3
+citygen seed 148,True,,True,79,29,True,42,0.0,0,0,42,1.0
+citygen seed 149,True,,True,110,25,True,42,0.0,0,0,42,1.2
+citygen seed 150,False,B1 not connected,True,54,23,True,32,0.0,0,0,32,1.0
+citygen seed 151,True,,True,582,126,True,291,0.0,0,0,291,4.9
+citygen seed 152,True,,True,220,62,True,101,0.0,0,0,101,2.1
+citygen seed 153,True,,True,228,52,True,135,0.0,0,0,135,2.2
+citygen seed 154,True,B1 not connected; B2 5 segments < 10 m,True,182,36,True,93,0.0,0,0,93,2.2
+citygen seed 155,True,B1 not connected,True,268,47,True,127,0.0,0,0,127,2.0
+citygen seed 156,True,,True,323,104,True,146,0.0,0,0,146,2.8
+citygen seed 157,True,B2 2 segments < 10 m,True,222,78,True,103,0.0,0,0,103,2.4
+citygen seed 158,True,,True,152,44,True,78,0.0,0,0,78,1.7
+citygen seed 159,True,,True,285,102,True,154,0.0,0,0,154,2.5
+citygen seed 160,True,,True,92,27,True,47,0.0,0,0,47,1.4
+citygen seed 161,True,,True,161,46,True,80,0.0,0,0,80,1.5
+citygen seed 162,True,,True,189,28,True,77,0.0,0,0,77,1.5
+citygen seed 163,False,B1 not connected,True,217,38,True,119,0.0,0,0,119,2.4
+citygen seed 164,True,,True,115,32,True,44,0.0,0,0,44,0.9
+citygen seed 165,True,,True,436,120,True,216,0.0,0,0,216,4.0
+citygen seed 166,False,B4 1 junctions with > 6 arms,True,414,99,True,216,0.0,0,0,216,4.6
+citygen seed 167,True,,True,96,28,True,38,0.0,0,0,38,1.3
+citygen seed 168,True,,True,296,85,True,139,0.0,0,0,139,1.8
+citygen seed 169,True,B2 1 segments < 10 m,True,187,52,True,93,0.0,0,0,93,1.2
+citygen seed 170,False,,True,43,11,True,24,0.0,0,0,24,1.2
+citygen seed 171,True,,True,384,129,True,171,0.0,0,0,171,3.2
+citygen seed 172,True,,True,381,93,True,194,0.0,0,0,194,3.1
+citygen seed 173,True,,True,167,47,True,66,0.0,0,0,66,1.4
+citygen seed 174,True,,True,321,77,True,182,0.0,0,0,182,2.6
+citygen seed 175,True,B4 1 junctions with > 6 arms,True,574,138,True,290,0.0,0,0,290,5.5
+citygen seed 176,True,,True,124,36,True,75,0.0,0,0,75,1.5
+citygen seed 177,False,,True,84,27,True,42,0.0,0,0,42,1.2
+citygen seed 178,True,,True,275,70,True,147,0.0,0,1,147,3.1
+citygen seed 179,True,,True,127,25,True,84,0.0,0,0,84,1.2
+citygen seed 180,True,,True,92,21,True,47,0.0,0,0,47,1.2
+citygen seed 181,False,,True,307,70,True,165,0.0,1,0,165,2.7
+citygen seed 182,True,,True,301,98,True,137,0.0,0,0,137,2.6
+citygen seed 183,True,,True,231,77,True,122,0.0,0,0,122,2.1
+citygen seed 184,False,,True,99,19,True,59,0.0,0,0,59,1.2
+citygen seed 185,True,,True,237,43,True,109,0.0,0,0,109,2.4
+citygen seed 186,True,,True,127,37,True,65,0.0,0,0,65,1.1
+citygen seed 187,False,,True,211,48,True,98,0.0,0,0,98,2.5
+citygen seed 188,True,B2 2 segments < 10 m,True,148,47,True,61,0.0,0,0,61,1.2
+citygen seed 189,False,,True,116,19,True,58,0.0,0,0,58,1.2
+citygen seed 190,True,,True,155,27,True,78,0.0,0,0,78,2.1
+citygen seed 191,True,,True,154,43,True,64,0.0,0,0,64,1.4
+citygen seed 192,True,B4 1 junctions with > 6 arms,True,622,141,True,319,0.0,0,0,319,6.8
+citygen seed 193,True,,True,137,34,True,69,0.0,0,0,69,1.6
+citygen seed 194,True,,True,257,57,True,120,0.0,0,0,120,1.9
+citygen seed 195,True,,True,154,31,True,52,0.0,0,0,52,1.6
+citygen seed 196,True,,True,216,37,True,122,0.0,0,0,122,2.7
+citygen seed 197,True,B1 not connected,True,233,67,True,137,0.0,0,0,137,2.4
+citygen seed 198,True,,True,129,41,True,72,0.0,0,0,72,1.0
+citygen seed 199,True,,True,91,31,True,49,0.0,0,0,49,1.6
+citygen seed 200,True,,True,288,90,True,149,0.0,0,0,149,2.6
+citygen seed 201,True,,True,402,75,True,200,0.0,0,0,200,2.6
+citygen seed 202,True,,True,208,59,True,99,0.0,0,0,99,1.6
+citygen seed 203,False,,True,280,69,True,150,0.0,0,0,150,3.2
+citygen seed 204,True,,True,97,19,True,49,0.0,0,0,49,1.2
+citygen seed 205,True,,True,301,83,True,170,0.0,0,0,170,3.1
+citygen seed 206,True,,True,110,38,True,64,0.0,0,0,64,1.2
+citygen seed 207,True,,True,106,36,True,48,0.0,0,0,48,1.3
+citygen seed 208,True,,True,258,85,True,156,0.0,0,0,156,2.4
+citygen seed 209,True,,True,206,47,True,96,0.0,0,0,96,1.7
+citygen seed 210,True,,True,201,48,True,107,0.0,0,0,107,1.4
+citygen seed 211,False,,True,390,110,True,193,0.0,0,0,193,3.6
+citygen seed 212,True,,True,125,48,True,64,0.0,0,0,64,1.8
+citygen seed 213,True,,True,232,71,True,121,0.0,0,0,121,2.2
+citygen seed 214,True,,True,136,35,True,55,0.0,0,0,55,1.4
+citygen seed 215,True,,True,53,14,True,35,0.0,0,0,35,1.1
+citygen seed 216,True,,True,343,100,True,194,0.0,0,0,194,3.5
+citygen seed 217,False,,True,159,42,True,91,0.0,0,0,91,1.8
+citygen seed 218,False,,True,152,33,True,84,0.0,0,0,84,1.8
+citygen seed 219,True,,True,109,38,True,59,0.0,0,0,59,1.0
+citygen seed 220,True,,True,364,80,True,201,0.0,0,0,201,3.4
+citygen seed 221,True,,True,214,48,True,106,0.0,0,0,106,2.2
+citygen seed 222,True,,True,137,43,True,65,0.0,0,0,65,1.7
+citygen seed 223,True,,True,113,26,True,67,0.0,0,0,67,1.1
+citygen seed 224,True,,True,360,83,True,181,0.0,0,0,181,3.0
+citygen seed 225,True,,True,339,88,True,173,0.0,0,0,173,2.8
+citygen seed 226,False,B1 not connected; B2 1 segments < 10 m,True,126,28,True,67,0.0,0,0,67,1.2
+citygen seed 227,True,,True,88,31,True,44,0.0,0,0,44,1.0
+citygen seed 228,True,,True,302,82,True,157,0.0,0,0,157,2.8
+citygen seed 229,True,,True,278,63,True,143,0.0,0,0,143,2.4
+citygen seed 230,True,,True,380,83,True,186,0.0,0,0,186,2.9
+citygen seed 231,True,,True,192,53,True,97,0.0,0,0,97,1.9
+citygen seed 232,True,,True,348,71,True,177,0.0,0,0,177,3.1
+citygen seed 233,False,B1 not connected,True,29,8,True,8,0.0,0,0,8,0.9
+citygen seed 234,True,,True,184,46,True,101,0.0,0,0,101,2.1
+citygen seed 235,True,,True,412,101,True,206,0.0,0,0,206,3.6
+citygen seed 236,True,,True,47,19,True,29,0.0,0,0,29,1.3
+citygen seed 237,False,,True,300,70,True,149,0.0,0,0,149,3.2
+citygen seed 238,True,,True,104,39,True,50,0.0,0,0,50,1.6
+citygen seed 239,True,B1 not connected,True,75,23,True,41,0.0,0,0,41,1.2
+citygen seed 240,True,,True,178,36,True,93,0.0,0,0,93,2.3
+citygen seed 241,True,,True,131,34,True,58,0.0,0,0,58,1.3
+citygen seed 242,True,,True,195,47,True,81,0.0,0,0,81,2.0
+citygen seed 243,True,,True,208,48,True,103,0.0,0,0,103,1.4
+citygen seed 244,True,,True,201,53,True,84,0.0,0,0,84,2.1
+citygen seed 245,True,,True,118,36,True,57,0.0,0,0,57,1.0
+citygen seed 246,True,,True,86,36,True,38,0.0,0,0,38,1.0
+citygen seed 247,True,,True,470,109,True,247,0.0,0,0,247,3.9
+citygen seed 248,True,,True,145,48,True,76,0.0,0,0,76,1.7
+citygen seed 249,False,B1 not connected,True,179,29,True,108,0.0,0,0,108,1.9
+citygen seed 250,True,,True,295,52,True,136,0.0,0,0,136,2.0
+citygen seed 251,True,,True,372,106,True,188,0.0,0,0,188,3.5
+citygen seed 252,True,,True,160,43,True,82,0.0,0,0,82,1.7
+citygen seed 253,True,,True,266,79,True,124,0.0,0,0,124,2.7
+citygen seed 254,True,,True,183,73,True,90,0.0,0,0,90,1.6
+citygen seed 255,True,,True,152,32,True,85,0.0,0,0,85,1.9
+citygen seed 256,True,,True,446,80,True,205,0.0,0,0,205,3.0
+citygen seed 257,False,B2 2 segments < 10 m,True,409,165,True,215,0.0,0,0,215,3.6
+citygen seed 258,True,,True,71,25,True,33,0.0,0,0,33,1.3
+citygen seed 259,True,B1 not connected,True,108,25,True,56,0.0,0,0,56,1.5
+citygen seed 260,True,,True,45,15,True,31,0.0,0,0,31,1.2
+citygen seed 261,False,,True,469,109,True,227,0.0,0,0,227,4.0
+citygen seed 262,True,,True,164,47,True,92,0.0,0,0,92,2.1
+citygen seed 263,True,B1 not connected,True,80,21,True,37,0.0,0,0,37,0.9
+citygen seed 264,True,B1 not connected; B2 4 segments < 10 m,True,147,33,True,70,0.0,0,0,70,2.1
+citygen seed 265,False,,True,553,149,True,267,0.0,0,0,267,5.5
+citygen seed 266,True,,True,256,56,True,117,0.0,0,0,117,2.9
+citygen seed 267,True,,True,153,40,True,78,0.0,0,0,78,1.6
+citygen seed 268,True,B1 not connected,True,271,77,True,155,0.0,0,0,155,2.8
+citygen seed 269,True,,True,254,50,True,121,0.0,0,0,121,1.6
+citygen seed 270,True,,True,119,43,True,57,0.0,0,0,57,1.6
+citygen seed 271,True,,True,522,99,True,275,0.0,0,0,275,5.5
+citygen seed 272,True,B1 not connected,True,179,50,True,88,0.0,0,0,88,1.4
+citygen seed 273,True,,True,270,124,True,123,0.0,0,0,123,2.1
+citygen seed 274,True,,True,374,69,True,185,0.0,0,0,185,2.9
+citygen seed 275,True,,True,172,38,True,102,0.0,1,0,102,1.9
+citygen seed 276,True,B1 not connected,True,71,18,True,42,0.0,0,0,42,1.2
+citygen seed 277,True,,True,300,72,True,150,0.0,0,0,150,3.1
+citygen seed 278,True,,True,181,38,True,96,0.0,0,0,96,1.2
+citygen seed 279,True,,True,322,65,True,142,0.0,0,0,142,3.0
+citygen seed 280,True,,True,198,49,True,107,0.0,0,0,107,1.8
+citygen seed 281,True,,True,304,93,True,150,0.0,0,0,150,2.8
+citygen seed 282,False,,True,664,126,True,339,0.0,8,0,339,9.7
+citygen seed 283,True,,True,110,24,True,61,0.0,0,0,61,1.8
+citygen seed 284,True,,True,124,28,True,65,0.0,0,0,65,1.3
+citygen seed 285,False,,True,236,49,True,91,0.0,0,0,91,1.4
+citygen seed 286,True,,True,71,28,True,34,0.0,0,0,34,1.3
+citygen seed 287,True,B1 not connected,True,87,28,True,51,0.0,0,0,51,1.4
+citygen seed 288,True,,True,197,41,True,106,0.0,0,0,106,2.4
+citygen seed 289,True,,True,293,54,True,160,0.0,0,0,160,2.3
+citygen seed 290,True,,True,155,36,True,75,0.0,0,0,75,1.8
+citygen seed 291,True,,True,298,63,True,137,0.0,0,0,137,2.6
+citygen seed 292,True,,True,315,89,True,166,0.0,0,0,166,2.2
+citygen seed 293,False,,True,337,87,True,176,0.0,0,0,176,2.5
+citygen seed 294,True,,True,275,77,True,143,0.0,0,0,143,2.1
+citygen seed 295,True,B1 not connected,True,55,8,True,21,0.0,0,0,21,1.3
+citygen seed 296,False,B1 not connected,True,172,55,True,90,0.0,0,0,90,2.0
+citygen seed 297,False,,True,192,41,True,78,0.0,0,0,78,1.5
+citygen seed 298,False,,True,173,33,True,87,0.0,0,0,87,1.3
+citygen seed 299,True,,True,208,55,True,110,0.0,0,0,110,2.4
+citygen seed 300,True,,True,307,90,True,160,0.0,0,0,160,2.6
+citygen seed 301,True,,True,296,71,True,144,0.0,0,0,144,3.3
+citygen seed 302,True,,True,190,43,True,103,0.0,0,0,103,2.0
+citygen seed 303,True,B1 not connected,True,46,11,True,18,0.0,0,0,18,1.0
+citygen seed 304,True,,True,203,47,True,103,0.0,0,0,103,2.0
+citygen seed 305,False,,True,242,52,True,128,0.0,5,0,128,2.6
+citygen seed 306,False,,True,319,85,True,133,0.0,0,0,133,2.4
+citygen seed 307,True,,True,72,18,True,38,0.0,0,0,38,1.0
+citygen seed 308,True,,True,261,62,True,137,0.0,0,0,137,2.7
+citygen seed 309,True,,True,411,92,True,194,0.0,0,0,194,4.0
+citygen seed 310,False,,True,176,36,True,88,0.0,0,0,88,1.6
+citygen seed 311,True,,True,64,20,True,25,0.0,0,0,25,1.2
+citygen seed 312,True,,True,47,17,True,24,0.0,0,0,24,0.8
+citygen seed 313,True,B1 not connected,True,143,38,True,75,0.0,0,0,75,1.3
+citygen seed 314,False,,True,137,38,True,83,0.0,0,0,83,1.6
+citygen seed 315,True,,True,291,76,True,156,0.0,0,0,156,2.4
+citygen seed 316,True,,True,216,54,True,93,0.0,0,0,93,1.5
+citygen seed 317,False,,True,221,50,True,131,0.0,0,0,131,1.6
+citygen seed 318,True,B2 1 segments < 10 m,True,185,49,True,114,0.0,0,0,114,2.4
+citygen seed 319,True,,True,83,29,True,37,0.0,0,0,37,1.1
+citygen seed 320,True,B1 not connected,True,216,41,True,119,0.0,0,0,119,2.2
+citygen seed 321,True,,True,247,54,True,129,0.0,0,0,129,2.4
+citygen seed 322,True,,True,246,48,True,117,0.0,0,0,117,2.2
+citygen seed 323,True,B1 not connected,True,140,39,True,64,0.0,0,0,64,1.4
+citygen seed 324,True,B1 not connected; B4 1 junctions with > 6 arms,True,366,74,True,172,0.0,0,0,172,2.8
+citygen seed 325,False,,True,804,187,True,400,0.0,0,0,400,9.4
+citygen seed 326,False,B2 4 segments < 10 m,True,442,102,True,186,0.0,0,0,186,3.0
+citygen seed 327,True,,True,200,63,True,104,0.0,0,0,104,2.0
+citygen seed 328,False,B1 not connected,True,34,8,True,24,0.0,0,0,24,1.3
+citygen seed 329,True,,True,132,42,True,59,0.0,0,0,59,1.5
+citygen seed 330,True,B2 7 segments < 10 m,True,188,49,True,104,0.0,0,0,104,1.7
+citygen seed 331,True,,True,91,28,True,42,0.0,0,0,42,1.2
+citygen seed 332,False,,True,59,13,True,22,0.0,0,0,22,1.1
+citygen seed 333,True,,True,144,47,True,86,0.0,0,0,86,1.7
+citygen seed 334,True,,True,217,40,True,107,0.0,0,0,107,2.2
+citygen seed 335,True,,True,77,37,True,35,0.0,0,0,35,1.3
+citygen seed 336,True,,True,179,43,True,109,0.0,0,0,109,2.3
+citygen seed 337,True,,True,375,91,True,192,0.0,0,0,192,3.9
+citygen seed 338,True,,True,201,47,True,100,0.0,0,0,100,1.6
+citygen seed 339,True,B1 not connected,True,230,56,True,108,0.0,0,0,108,2.1
+citygen seed 340,True,,True,218,59,True,120,0.0,0,0,120,1.7
+citygen seed 341,True,,True,181,43,True,94,0.0,0,0,94,1.8
+citygen seed 342,True,,True,165,45,True,85,0.0,0,0,85,1.9
+citygen seed 343,False,B5 14 junctions 13 entries,True,27,10,True,17,0.0,0,0,17,1.0
+citygen seed 344,False,,True,388,85,True,202,0.0,0,0,202,3.4
+citygen seed 345,True,,True,208,62,True,108,0.0,0,0,108,1.8
+citygen seed 346,True,,True,147,29,True,66,0.0,0,0,66,1.6
+citygen seed 347,True,,True,458,135,True,219,0.0,1,0,219,3.7
+citygen seed 348,True,,True,463,102,True,218,0.0,0,0,218,3.9
+citygen seed 349,True,,True,166,38,True,79,0.0,0,0,79,1.6
+citygen seed 350,True,,True,117,35,True,70,0.0,0,0,70,1.5
+citygen seed 351,True,,True,391,79,True,201,0.0,0,0,201,3.1
+citygen seed 352,True,,True,438,140,True,209,0.0,0,0,209,3.3
+citygen seed 353,True,,True,121,22,True,68,0.0,0,0,68,1.3
+citygen seed 354,False,,True,299,54,True,154,0.0,0,0,154,2.0
+citygen seed 355,True,,True,453,110,True,213,0.0,0,0,213,4.0
+citygen seed 356,True,,True,103,34,True,47,0.0,0,0,47,1.1
+citygen seed 357,True,,True,142,32,True,65,0.0,0,0,65,1.2
+citygen seed 358,True,B2 7 segments < 10 m,True,212,42,True,109,0.0,0,0,109,1.8
+citygen seed 359,True,,True,341,88,True,168,0.0,2,0,168,3.7
+citygen seed 360,True,,True,168,41,True,100,0.0,0,0,100,1.5
+citygen seed 361,True,,True,277,75,True,134,0.0,0,0,134,2.0
+citygen seed 362,False,,True,341,92,True,154,0.0,0,0,154,2.6
+citygen seed 363,True,B1 not connected,True,120,33,True,60,0.0,0,0,60,1.4
+citygen seed 364,False,,True,163,44,True,71,0.0,0,0,71,1.5
+citygen seed 365,True,,True,122,44,True,67,0.0,0,0,67,1.7
+citygen seed 366,True,,True,370,100,True,168,0.0,0,0,168,3.7
+citygen seed 367,True,,True,291,82,True,141,0.0,0,0,141,2.9
+citygen seed 368,True,,True,284,73,True,136,0.0,0,0,136,1.5
+citygen seed 369,False,B2 16 segments < 10 m,True,571,105,True,301,0.0,0,0,301,5.1
+citygen seed 370,True,,True,558,115,True,297,0.0,0,0,297,4.7
+citygen seed 371,False,,True,163,48,True,77,0.0,0,0,77,1.8
+citygen seed 372,True,,True,212,59,True,112,0.0,0,0,112,2.4
+citygen seed 373,True,,True,666,148,True,370,0.0,0,0,370,6.2
+citygen seed 374,False,,True,306,87,True,136,0.0,0,0,136,2.9
+citygen seed 375,True,B4 2 junctions with > 6 arms,True,285,48,True,142,0.0,0,0,142,1.9
+citygen seed 376,True,,True,198,58,True,98,0.0,0,0,98,1.9
+citygen seed 377,True,B4 1 junctions with > 6 arms,True,206,52,True,97,0.0,0,0,97,2.4
+citygen seed 378,True,,True,279,78,True,142,0.0,0,0,142,1.8
+citygen seed 379,True,,True,104,17,True,54,0.0,0,0,54,1.4
+citygen seed 380,True,B2 4 segments < 10 m,True,232,68,True,106,0.0,0,0,106,2.4
+citygen seed 381,False,B1 not connected,True,120,28,True,71,0.0,0,0,71,1.8
+citygen seed 382,True,B1 not connected,True,176,46,True,81,0.0,0,0,81,1.8
+citygen seed 383,True,,True,153,42,True,86,0.0,0,0,86,1.9
+citygen seed 384,False,B1 not connected,True,126,14,True,62,0.0,0,0,62,0.9
+citygen seed 385,True,,True,145,58,True,68,0.0,0,0,68,1.5
+citygen seed 386,True,,True,126,40,True,56,0.0,0,0,56,1.1
+citygen seed 387,True,,True,158,59,True,75,0.0,0,0,75,1.1
+citygen seed 388,True,,True,275,56,True,126,0.0,0,0,126,1.8
+citygen seed 389,True,B2 10 segments < 10 m,True,523,116,True,258,0.0,0,0,258,2.0
+citygen seed 390,True,,True,187,49,True,97,0.0,0,0,97,2.0
+citygen seed 391,True,,True,595,135,True,300,0.0,0,0,300,2.2
+citygen seed 392,True,,True,74,21,True,32,0.0,0,0,32,1.0
+citygen seed 393,True,,True,193,58,True,93,0.0,0,0,93,1.7
+citygen seed 394,True,B1 not connected,True,57,20,True,34,0.0,0,0,34,0.8
+citygen seed 395,True,,True,153,49,True,61,0.0,0,0,61,1.1
+citygen seed 396,True,,True,265,67,True,128,0.0,0,0,128,1.5
+citygen seed 397,True,,True,196,63,True,96,0.0,0,0,96,1.7
+citygen seed 398,False,,True,320,51,True,172,0.0,0,1,172,1.5
+citygen seed 399,True,,True,230,56,True,121,0.0,0,0,121,1.2
+citygen seed 400,True,B1 not connected,True,25,10,True,9,0.0,0,0,9,0.6
